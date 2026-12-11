@@ -46,7 +46,7 @@ This project has simple agent-based architecture. Each linux VM runs two bash sc
 Manages the lifecycle of a PostgreSQL Docker container(start,stop,create) and ensures the database service is available before agents run.
 
 ```bash
-bash scripts/psql_docker.sh start postgres password
+bash scripts/psql_docker.sh create postgres password
 ```
 
 ---
